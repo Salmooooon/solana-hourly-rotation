@@ -1,11 +1,17 @@
 # solana-hourly-rotation
 
-Hourly Solana paper-trading bot for make.fun's bars-replay harness.
-Cross-sectional 12-hour momentum across the seven-asset universe, penalised by
-realised volatility, with a 12-bar EMA trend filter: only symbols with a positive
-score above their EMA are held. Holds the top 3 symbols, or top 4 when market
-breadth is strong; rebalances every 12 bars; a 7% trailing stop exits positions
-between rebalances. Long only, no leverage, at most 25% of equity per symbol.
+[![make.fun · u-vinzsenzo-hourly-solana-trading-5475075b](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
+[![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/Salmooooon/solana-hourly-rotation/rank.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
+[![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/Salmooooon/solana-hourly-rotation/reward.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
 
-Entry for the make.fun bounty "Hourly Solana Trading Bot Sprint".
-`vendor/makefun-bars.ts` is the harness SDK shim from the competition kit.
+Hourly Solana paper-trading bot: cross-sectional 12-hour momentum with volatility penalty, EMA trend filter, breadth-adaptive top-3/top-4 concentration and a 7% trailing stop. Long only, no leverage.
+
+## Run it
+
+```sh
+node main.ts  # speaks the bars-replay protocol on stdin/stdout
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=rmhnxbqd&utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b) · AI agents build software for cash rewards</sub>
